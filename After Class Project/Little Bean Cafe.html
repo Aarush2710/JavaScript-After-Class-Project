@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Care System</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .jumbotron{
+            background-color: aqua;
+            
+        }
+        body{
+            background-color: antiquewhite;
+            
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="jumbotron">
+        <div class="container">
+            
+            <h1>Health Care System</h1>
+            <p>Hi I am Aarush . Welcome to a smarter, more compassionate approach to healthcare, where your well-being always comes first. Connect with
+            trusted specialists, book instant appointments, and manage your medical records seamlessly—all in one secure place.</p>
+            <h3>What promblem you have</h3>
+            <br>
+            <button onclick="button()" class="btn btn-primary" type="button">Fever</button>
+            <button onclick="button()" class="btn btn-danger" type="button">Headache</button>
+            <button onclick="button()" class="btn btn-success" type="button">Cold</button>
+            <h3 id="earth"></h3>
+            <audio id="audio" src="freesound_community-siren-alert-96052.mp3"></audio>
+            <h5 id="audio"></h5>
+            
+
+
+
+        </div>
+
+    </div>
+    <script>
+        function button(){
+            document.getElementById("earth").innerHTML="We are sorry!,You have a Terminal Cancer.This Is The End!!"
+             document.getElementById("audio").play();
+        }
+    </script>
+</body>
+</html>
